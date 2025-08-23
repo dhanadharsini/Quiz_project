@@ -41,7 +41,10 @@ function QuizPage() {
      {questions}
      <div>
 { !submitted?<button className="submit" onClick={handleSubmit}>Submit</button>:
-<h1>Score is {score}/{data.length}</h1>
+<div className="final">
+   <h1>Score is {score}/{data.length}</h1> 
+   <button className="newgame">New Game</button>
+   </div>
 }     </div>
     </div>
   )
